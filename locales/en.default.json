@@ -55,7 +55,7 @@
       "next_slide": "Slide right",
       "previous_slide": "Slide left",
       "name": "Slider"
-    }
+    },
   },
   "newsletter": {
     "label": "Email",
@@ -267,6 +267,21 @@
     }
   },
   "sections": {
+    "recently_viewed_products": {
+      "name": "Recently Viewed Products",
+      "previous_slide": "Previous slide",
+      "next_slide": "Next slide",
+      "settings": {
+        "name": "Recently Viewed Products",
+        "products_to_show": "Products to show",
+        "heading": "Heading",
+        "subheading": "Subheading",
+        "show_vendor": "Show vendor",
+        "show_stock": "Show stock",
+        "show_price": "Show price",
+        "show_rating": "Show rating"
+      }
+    },
     "announcements": {
       "previous_announcement": "Previous announcement",
       "next_announcement": "Next announcement",

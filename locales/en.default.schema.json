@@ -364,6 +364,32 @@
     }
   },
   "sections": {
+    "recently_viewed_products": {
+      "name": "Recently viewed products",
+      "settings": {
+        "heading": {
+          "label": "Heading"
+        },
+        "subheading": {
+          "label": "Subheading"
+        },
+        "products_to_show": {
+          "label": "Number of products"
+        },
+        "show_vendor": {
+          "label": "Show vendor"
+        },
+        "show_stock": {
+          "label": "Show stock status"
+        },
+        "show_rating": {
+          "label": "Show product rating"
+        }
+      },
+      "presets": {
+        "name": "Recently viewed products"
+      }
+    },
     "all": {
       "animation": {
         "content": "Animations",
